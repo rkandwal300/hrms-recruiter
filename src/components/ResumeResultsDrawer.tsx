@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { X, Download, Eye, LayoutGrid, List, MapPin, Briefcase, Star } from 'lucide-react';
+import {  Download, Eye, LayoutGrid, List, MapPin, Briefcase, Star } from 'lucide-react';
 import { Button } from './ui/button';
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from './ui/sheet';
 import { Badge } from './ui/badge';
@@ -20,7 +20,7 @@ export function ResumeResultsDrawer({
   onClose,
   candidates,
   onViewDetails
-}: ResumeResultsDrawerProps) {
+}: Readonly<ResumeResultsDrawerProps>) {
   const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid');
 
   const getMatchColor = (percentage: number) => {

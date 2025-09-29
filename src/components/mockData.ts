@@ -1,4 +1,4 @@
-import type { Candidate, ChatHistory, ChatMessage } from './types';
+import type { Candidate, ChatHistory } from './types';
 
 export const mockCandidates: Candidate[] = [
   {

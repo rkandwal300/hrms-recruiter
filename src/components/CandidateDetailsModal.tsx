@@ -1,4 +1,4 @@
-import { Download, Mail, Phone, MapPin, Briefcase, Calendar, Star, X } from 'lucide-react';
+import { Download, Mail, Phone, MapPin, Briefcase, Calendar, Star,  } from 'lucide-react';
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from './ui/dialog';
 import { Button } from './ui/button';
 import { Badge } from './ui/badge';
@@ -17,7 +17,7 @@ export function CandidateDetailsModal({
   candidate,
   isOpen,
   onClose
-}: CandidateDetailsModalProps) {
+}: Readonly<CandidateDetailsModalProps>) {
   if (!candidate) return null;
 
   const getMatchColor = (percentage: number) => {
